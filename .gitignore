@@ -8,3 +8,4 @@
 **/*.log
 **/*.tsbuildinfo
 .env*.local
+config.bat

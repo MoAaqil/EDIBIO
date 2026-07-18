@@ -7,8 +7,8 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "concurrently \"npm run dev --workspace=apps/web\" \"npm run dev --workspace=apps/server\"",
-    "build": "npm run build --workspace=apps/web && npm run build --workspace=apps/server",
+    "dev": "node init && concurrently \"npm run dev --workspace=apps/web\" \"npm run dev --workspace=apps/server\"",
+    "build": "node init && npm run build --workspace=apps/web && npm run build --workspace=apps/server",
     "lint": "npm run lint --workspace=apps/web && npm run lint --workspace=apps/server",
     "test": "npm run test --workspace=apps/web && npm run test --workspace=apps/server"
   },

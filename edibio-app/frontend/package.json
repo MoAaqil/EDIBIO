@@ -6,9 +6,9 @@
   "author": "Edibio",
   "main": "main.js",
   "scripts": {
-    "dev": "node copy-backend.js && next dev",
-    "build": "node copy-backend.js && next build",
-    "start": "node copy-backend.js && next start",
+    "dev": "node init && node copy-backend.js && next dev",
+    "build": "node init && node copy-backend.js && next build",
+    "start": "node init && node copy-backend.js && next start",
     "lint": "eslint",
     "electron:dev": "npm run build && electron .",
     "electron:build": "npm run build && electron-builder"
